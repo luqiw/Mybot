@@ -3,6 +3,7 @@ import hmac
 import hashlib
 import secrets
 import requests
+from app.models.session import UserSession
 
 from datetime import datetime, timedelta, timezone
 
